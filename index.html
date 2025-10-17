@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MyCT Website — Clone</title>
+    <script type="text/javascript">
+     var clevertap = {event:[], profile:[], account:[], onUserLogin:[], notifications:[], privacy:[]};
+ // replace with the CLEVERTAP_ACCOUNT_ID with the actual ACCOUNT ID value from your Dashboard -> Settings page
+clevertap.account.push({ "id": "W8W-686-W67Z" });
+clevertap.privacy.push({optOut: false}); //set the flag to true, if the user of the device opts out of sharing their data
+clevertap.privacy.push({useIP: true}); //set the flag to true, if the user agrees to share their IP data
+ (function () {
+     var wzrk = document.createElement('script');
+     wzrk.type = 'text/javascript';
+     wzrk.async = true;
+     wzrk.src = ('https:' == document.location.protocol ? 'https://d2r1yp2w7bby2u.cloudfront.net' : 'http://static.clevertap.com') + '/js/clevertap.min.js';
+     var s = document.getElementsByTagName('script')[0];
+     s.parentNode.insertBefore(wzrk, s);
+  })();
+</script>
+  <style>
+    :root{--accent:#0f62fe;--muted:#6b7280;--bg:#f8fafc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial;margin:0;background:linear-gradient(180deg,#f7fbff 0%,var(--bg) 100%);color:#0f1724}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;max-width:1100px;margin:18px auto}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:8px;border:1px solid rgba(15,98,254,0.12);background:transparent;cursor:pointer}
+    .btn.primary{background:var(--accent);color:white;border:none}
+
+    .container{max-width:1100px;margin:0 auto;padding:18px}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04);}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+
+    /* Register / Login column */
+    .auth{display:flex;flex-direction:column;gap:14px}
+    .auth h2{font-size:18px;margin:0}
+    .form-row{display:flex;flex-direction:column;gap:8px}
+    label{font-size:13px;color:var(--muted)}
+    input[type=text],input[type=email],input[type=password]{padding:10px;border-radius:8px;border:1px solid #e6eef8;background:#fbfdff}
+    .small{font-size:13px;color:var(--muted)}
+    .controls{display:flex;gap:8px}
+
+    /* Push event */
+    .push{margin-top:12px}
+    textarea{width:100%;min-height:80px;padding:10px;border-radius:8px;border:1px solid #e6eef8}
+
+    /* Explore verticals */
+    .verticals{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+    .vertical{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);display:flex;gap:12px;align-items:center;border:1px solid #eef6ff}
+    .vertical img{width:48px;height:48px;border-radius:8px;object-fit:cover}
+    .vertical h4{margin:0;font-size:14px}
+    .vertical p{margin:0;font-size:12px;color:var(--muted)}
+
+    /* footer gallery */
+    .gallery{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+    .badge{width:60px;height:36px;border-radius:8px;background:#eff6ff;display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--accent)}
+
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      header{padding:12px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CT</div>
+      <div>
+        <div style="font-weight:700">MyCT Website</div>
+        <div style="font-size:12px;color:var(--muted)">A clean, simple site</div>
+      </div>
+    </div>
+    <nav>
+      <button class="btn">Register</button>
+      <button class="btn">Login</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Welcome to MyCT</h1>
+          <p class="lead">A simple, elegant single-page site with register, login and push-event controls — ready to customize and deploy.</p>
+
+          <div class="card" style="margin-top:12px;display:flex;gap:12px;align-items:center">
+            <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="LHS" style="width:120px;height:80px;object-fit:cover;border-radius:8px">
+            <div>
+              <div style="font-weight:700">Register Subscribe for updates!</div>
+              <div class="small">Get notified about new features and releases.</div>
+            </div>
+          </div>
+
+          <div class="verticals">
+            <div class="vertical"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="v1"><div><h4>Retail</h4><p>Commerce & stores</p></div></div>
+            <div class="vertical"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="v2"><div><h4>Finance</h4><p>Payments & lending</p></div></div>
+            <div class="vertical"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="v3"><div><h4>Health</h4><p>Care & insurance</p></div></div>
+            <div class="vertical"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="v4"><div><h4>Travel</h4><p>Bookings & trips</p></div></div>
+          </div>
+
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:12px;align-items:center">
+          <button class="btn primary" id="downloadBtn">Download App</button>
+          <button class="btn" id="learnBtn">Learn more</button>
+        </div>
+      </div>
+
+      <aside class="card" style="width:100%">
+        <div class="auth">
+          <div>
+            <h2>Register</h2>
+            <div class="form-row">
+              <label for="rname">Full name</label>
+              <input id="rname" type="text" placeholder="Your full name">
+            </div>
+            <div class="form-row">
+              <label for="remail">Email</label>
+              <input id="remail" type="email" placeholder="you@example.com">
+            </div>
+            <div class="form-row">
+              <label for="remail">User ID</label>
+              <input id="remail" type="text" placeholder="User ID">
+            </div>
+            <div class="form-row">
+              <label for="remail">Phone</label>
+              <input id="remail" type="text" placeholder="+91">
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn primary" id="regBtn">Register</button>
+              <button class="btn" id="subBtn">Subscribe</button>
+            </div>
+          </div>
+
+          <hr style="border:none;border-top:1px dashed #eef6ff">
+
+          <div>
+            <h2>Login</h2>
+            <div class="form-row">
+              <label for="lemail">Email</label>
+              <input id="lemail" type="email" placeholder="you@example.com">
+            </div>
+            <div class="form-row">
+              <label for="remail">User ID</label>
+              <input id="remail" type="text" placeholder="User ID">
+            </div>
+            <div class="form-row">
+              <label for="remail">Phone</label>
+              <input id="remail" type="text" placeholder="+91">
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn primary" id="loginBtn">Login</button>
+              <button class="btn" id="forgotBtn">Forgot?</button>
+            </div>
+          </div>
+
+          <hr style="border:none;border-top:1px dashed #eef6ff">
+
+          <div class="push">
+            <h3 style="margin:0 0 8px">Push Event</h3>
+            <textarea id="evtmsg" placeholder="Type push event payload here..."></textarea>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn primary" id="sendEvt">Send Event</button>
+              <button class="btn" id="evtClear">Clear</button>
+            </div>
+            <div id="evtStatus" class="small" style="margin-top:8px"></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:18px">
+      <div class="card">
+        <h3 style="margin:0 0 8px">Explore Business Verticals</h3>
+        <div class="gallery">
+          <div class="badge">Retail</div>
+          <div class="badge">Finance</div>
+          <div class="badge">Health</div>
+          <div class="badge">Travel</div>
+          <div class="badge">Media</div>
+          <div class="badge">E‑comm</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Simple client-side interactions — no backend.
+    document.getElementById('regBtn').addEventListener('click',()=>{
+      const name=document.getElementById('rname').value.trim();
+      const email=document.getElementById('remail').value.trim();
+      if(!name||!email){alert('Please enter name and email');return}
+      alert('Thanks for registering, '+name+'!');
+    });
+
+    document.getElementById('loginBtn').addEventListener('click',()=>{
+      const email=document.getElementById('lemail').value.trim();
+      const pass=document.getElementById('lpass').value;
+      if(!email||!pass){alert('Enter email and password');return}
+      alert('Logged in as '+email);
+    });
+
+    document.getElementById('sendEvt').addEventListener('click',()=>{
+      const msg=document.getElementById('evtmsg').value.trim();
+      const st=document.getElementById('evtStatus');
+      if(!msg){st.textContent='Please enter a message to send.';return}
+      st.textContent='Event sent — payload length: '+msg.length+' chars.';
+      setTimeout(()=>{st.textContent=''},4000);
+    });
+
+    document.getElementById('evtClear').addEventListener('click',()=>{document.getElementById('evtmsg').value='';document.getElementById('evtStatus').textContent='';});
+
+    // Learn / Download simple actions
+    document.getElementById('learnBtn').addEventListener('click',()=>{window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})});
+  </script>
+</body>
+</html>
